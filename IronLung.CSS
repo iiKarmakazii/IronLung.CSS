@@ -16,7 +16,7 @@ Please do NOT remove this credit, unless your coding becomes unrecognizable from
 
 
 body {
-	background: url('https://iili.io/qdxSsAg.webp') center center fixed;
+	background: url('https://i.ibb.co/Fky1Xp1h/qdx-Ss-Ag.webp') center center fixed;
 	background-size: 105%;
 	font-family: "Smooch Sans", sans-serif;
 	color: #fff
@@ -164,7 +164,7 @@ button.button, button.button:hover {
 .alert,
 .alert-warning,
 .alert-danger {
-	background: url('https://iili.io/qdzYRSt.webp') !important;
+	background: url('https://i.ibb.co/67MR1bN8/qdz-YRSt.webp') !important;
 	border: 1px solid red;
 	color: #fff;
 	border-radius: 5px !important
@@ -217,7 +217,7 @@ h3 {
 
 /* RIGHT SIDE PANELS */
 .panel {
-	background:url('https://iili.io/qdzYRSt.webp') !important;
+	background:url('https://i.ibb.co/67MR1bN8/qdz-YRSt.webp') !important;
 	box-shadow: none !important;
 	border: 1px solid red !important;
 	color: #fff !important;
@@ -647,7 +647,7 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 
 
 div.cave-grid>img /* Pregnant Lionesses */ {
-	content: url('https://iili.io/qdI2pxs.webp') !important;
+	content: url('https://i.ibb.co/Xrh4106y/qd-I2pxs.webp') !important;
         width: 250px;
     height: 120px;
     object-fit: cover;
@@ -656,7 +656,7 @@ div.cave-grid>img /* Pregnant Lionesses */ {
 
 
 a[href$="343337"]>div.cave-grid>img {
-	content: url('https://iili.io/qdIdcyF.webp') !important
+	content: url('https://i.ibb.co/tMQVYnkx/qd-Idcy-F.webp') !important
 }
 
 
@@ -669,12 +669,12 @@ a[href$="lionoverview.php?id=270024"]>div.cave-grid>img /* Pride Overview */ {
 
 
 a[href$="unsorted.php?id=270024"]>div.cave-grid>img /* Unsorted */ {
-	content: url('https://iili.io/qdIFmPf.gif') !important
+	content: url('https://i.postimg.cc/mkkdYJMd/qd-IFm-Pf.gif') !important
 }
 
 
 .mound-grid img /* Mound(s) */ {
-	content: url("https://iili.io/qdICihP.webp");
+	content: url("https://i.ibb.co/JwTNDKv5/qd-ICih-P.webp");
     height: 100px;
 	object-fit:cover;
 }
